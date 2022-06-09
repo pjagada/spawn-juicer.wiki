@@ -27,7 +27,7 @@ global centerPointX := 162.7
 global centerPointZ := 194.5
 global radius := 5
 ```
-[My blacklist](https://cdn.discordapp.com/attachments/846477312438566934/919571471737704508/blacklist.txt) - takes out the really bad spawns
+[My blacklist](https://cdn.discordapp.com/attachments/846477312438566934/919571471737704508/blacklist.txt)
 
 ### Taiga seed: 2483313382402348964
 ```
@@ -36,7 +36,9 @@ global centerPointZ := 240.5
 global radius := 50
 ```
 [Hanabi's "Optimal Spawn" whitelist]()
+
 [Hanabi's "Good Spawn" whitelist]()
+
 [Hanabi's blacklist]()
 
 ### Dolphin seed: -4530634556500121041
