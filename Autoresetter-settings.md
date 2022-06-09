@@ -35,15 +35,25 @@ global centerPointX := -272.5
 global centerPointZ := 240.5
 global radius := 50
 ```
-[Hanabi's "Optimal Spawn" whitelist]()
+[Hanabi's "Optimal Spawn" whitelist]() - the green spawns in the image below
 
-[Hanabi's "Good Spawn" whitelist]()
+[Hanabi's "Good Spawn" whitelist]() - the green and yellow spawns in the image below
 
 [Hanabi's blacklist]()
+
+![Hanabi's taiga spawn guide](https://media.discordapp.net/attachments/854765727461277746/973084727969996810/2022-05-09_12.47.21.png?width=1043&height=586)
+
 
 ### Dolphin seed: -4530634556500121041
 ```
 global centerPointX := 177.5
 global centerPointZ := 201.5
-global radius := 8.5
 ```
+```
+global radius := 8.5 ; light green
+global radius := 11.5 ; dark green
+global radius := 15.6 ; yellow
+global radius := 17 ; orange
+```
+
+![Hanabi's dolphin spawn guide](https://media.discordapp.net/attachments/854765727461277746/973101940282105876/2022-05-09_13.58.13.png?width=1043&height=586)
