@@ -16,10 +16,11 @@ If you have no loads, you should definitely try decreasing your spawn radius. If
 ## Any%
 ### Vine seed: 854508085422325770
 ```
-global centerPointX := 
-global centerPointZ := 
-global radius := 
+global centerPointX := -201.5
+global centerPointZ := 229.5
+global radius := 18
 ```
+[OmegaKnight's blacklist](https://cdn.discordapp.com/attachments/854765727461277746/983939882361716746/blacklist.txt)
 
 ### Gravel seed: -3294725893620991126
 ```
@@ -35,11 +36,11 @@ global centerPointX := -272.5
 global centerPointZ := 240.5
 global radius := 50
 ```
-[Hanabi's "Optimal Spawn" whitelist]() - the green spawns in the image below
+[Hanabi's "Optimal Spawn" whitelist](https://cdn.discordapp.com/attachments/984592292578992130/985279894512619590/whitelist.txt) - the green spawns in the image below
 
-[Hanabi's "Good Spawn" whitelist]() - the green and yellow spawns in the image below
+[Hanabi's "Good Spawn" whitelist](https://cdn.discordapp.com/attachments/984592292578992130/985279728606920754/whitelist.txt) - the green and yellow spawns in the image below
 
-[Hanabi's blacklist]()
+[Hanabi's blacklist](https://cdn.discordapp.com/attachments/984592292578992130/984592320613716008/blacklist.txt)
 
 ![Hanabi's taiga spawn guide](https://media.discordapp.net/attachments/854765727461277746/973084727969996810/2022-05-09_12.47.21.png?width=1043&height=586)
 
@@ -57,3 +58,19 @@ global radius := 17 ; orange
 ```
 
 ![Hanabi's dolphin spawn guide](https://media.discordapp.net/attachments/854765727461277746/973101940282105876/2022-05-09_13.58.13.png?width=1043&height=586)
+
+## Cover Me in Debris
+### 3168991511258463298
+```
+global centerPointX := 257.5
+global centerPointZ := 228.5
+global radius := 7
+```
+
+## Full inventory
+### 1400000003692092926
+```
+global centerPointX := 72.5
+global centerPointZ := 6.5
+global radius := 6.5
+```
