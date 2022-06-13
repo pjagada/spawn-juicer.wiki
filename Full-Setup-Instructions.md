@@ -79,3 +79,13 @@ This method is good for recording with two instances of OBS. One instance will u
 The [Specnr setup video](https://www.youtube.com/watch?v=0xAHMW93MQw) uses Source Record as opposed to two OBS instances, but it is still a good reference since a lot of the setup process is the same.
 
 Two instances is preferred to using Source Record since Source Record is more resource-intensive, but if you want to use Source Record, watch [the Specnr setup video](https://www.youtube.com/watch?v=0xAHMW93MQw) on how to set up OBS.
+
+## Final notes
+Once you have everything setup, click "OK" on the spawn juicer pop up and you're good to start resetting. [The hotkey and options guide](https://github.com/pjagada/spawn-juicer/wiki/Options,-Hotkeys,-and-Script-Guide) has more information on how to use the macro.
+
+### World Bopper
+To use Specnr's `worldBopper9000.py`, you will need to [download and install Python](https://www.python.org/downloads/). You will also need to edit the script to configure your instance directory. This script just deletes all `New World` or `Speedrun #` worlds from all of your instances very fast.
+
+### Troubleshooting
+See the troubleshooting page.
+
