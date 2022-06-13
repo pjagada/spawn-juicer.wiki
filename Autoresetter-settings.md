@@ -18,7 +18,7 @@ If you have no loads, you should definitely try decreasing your spawn radius. If
 ```
 global centerPointX := -217.5
 global centerPointZ := 226.5
-global radius := 25
+global radius := 30
 ```
 [OmegaKnight's blacklist](https://cdn.discordapp.com/attachments/854765727461277746/983939882361716746/blacklist.txt)
 
