@@ -87,5 +87,5 @@ Once you have everything setup, click "OK" on the spawn juicer pop up and you're
 To use Specnr's `worldBopper9000.py`, you will need to [download and install Python](https://www.python.org/downloads/). You will also need to edit the script to configure your instance directory. This script just deletes all `New World` or `Speedrun #` worlds from all of your instances very fast.
 
 ### Troubleshooting
-See the [Help and Troubleshooting page](Help and Troubleshooting).
+See the [Help and Troubleshooting page](https://github.com/pjagada/spawn-juicer/wiki/Help-and-Troubleshooting).
 
