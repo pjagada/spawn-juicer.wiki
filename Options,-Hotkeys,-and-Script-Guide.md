@@ -21,8 +21,8 @@
 * `freeMemory` - boolean - if instance freezing is enabled, this will free up the memory of background instances that are loaded in and have a good spawn. However, note that this tends to cause lag and is really only useful if you're limited by RAM. It can also hurt your SSD life because it's writing and reading a lot of memory between your RAM and SSD
 * `affinity` - boolean - allows you to add more instances without them affecting your main instance's performance since you can customize what proportion of resources are given to background instances
 * `lowBitmaskMultiplier` - decimal - if you enable affinity, this number (from 0.0 to 1.0) controls how many threads are given where. A lower number means that more threads are given to the main instance and fewer to the background instances (so background instances will reset slower but if your main instance is suffering in fps, lowering the number will help). A higher number will lower the threads given to your main instance (your framerate may drop if you make this number really high) and more threads will be given to background instances (they will reset faster)
-* obsDelay - integer - increase this number if scenes are not switching in OBS
-* wallSwitch - boolean - enable this if you want another scene to show when all instances are resetting. This scene will be switched to with `F12`.
+* `obsDelay` - integer - increase this number if scenes are not switching in OBS
+* `wallSwitch` - boolean - enable this if you want another scene to show when all instances are resetting. This scene will be switched to with `F12`.
 
 See the [recommended autoresetter settings](https://github.com/pjagada/spawn-juicer/wiki/Autoresetter-settings) for information on `centerPointX`, `centerPointZ`, `radius`, and `giveAngle`
 
