@@ -16,9 +16,9 @@ If you have no loads, you should definitely try decreasing your spawn radius. If
 ## Any%
 ### Vine seed: 854508085422325770
 ```
-global centerPointX := -201.5
-global centerPointZ := 229.5
-global radius := 18
+global centerPointX := -217.5
+global centerPointZ := 226.5
+global radius := 25
 ```
 [OmegaKnight's blacklist](https://cdn.discordapp.com/attachments/854765727461277746/983939882361716746/blacklist.txt)
 
