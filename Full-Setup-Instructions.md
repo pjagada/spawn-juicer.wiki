@@ -16,6 +16,9 @@
 12. Repeat the above for how many ever instances you plan on using. Start with more than you think you can handle, since it's easier to remove instances than it is to add them.
 
 ## Initial macro setup
+
+[This video](https://youtu.be/Z8RNLAw5Qf4) also shows some of the next steps if it's easier for you to follow that.
+
 1. [Download](https://www.autohotkey.com/) and install AutoHotkey
 2. [Download the latest release](https://github.com/pjagada/spawn-juicer/releases/latest) and extract all into one folder.
 3. Open up all your instances (for the initial setup, make sure you keep track of the order and which one is which, so open them slowly).
