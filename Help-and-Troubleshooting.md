@@ -11,5 +11,7 @@ If you are having issues, make sure:
 ### Get help
 If you need further help, ask in [#public-help](https://discord.com/channels/755878212571103392/861679137805434930) in the [SSG Discord](https://discord.gg/EFvygzt).
 
+Enable logging by setting `global logging := true` in `2_options.ahk`, then run the macro until your problem arises, then send the generated file `macro_logs.txt` in Discord when you ask for help.
+
 ### Submit an issue
 If there is a bug that you have confirmed is not your fault or have a recommendation on a feature, you can [create an issue](https://github.com/pjagada/spawn-juicer/issues).
