@@ -5,7 +5,7 @@ Before you get any help, make sure you have read through the full wiki, especial
 ### Common issues
 If you are having issues, make sure:
 * you are using the [latest version](https://github.com/pjagada/spawn-juicer/releases/latest)
-* you have at least one world in each instance (doesn't matter if it's practice map/speedrun world/other random world)
+* you restarted your PC sometime in the last 45 days
 
 If you get the issue that says "Error running command, see troubleshooting guide," follow [these instructions](https://docs.google.com/document/d/1AnotYNNwOOXVQjP4988Z-c5U8Gurj62M8hjovtbY-Aw/edit) and make sure to restart your computer after that so those changes take effect.
 
