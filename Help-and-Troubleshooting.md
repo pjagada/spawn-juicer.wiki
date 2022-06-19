@@ -5,8 +5,9 @@ Before you get any help, make sure you have read through the full wiki, especial
 ### Common issues
 If you are having issues, make sure:
 * you are using the [latest version](https://github.com/pjagada/spawn-juicer/releases/latest)
-* you have no spaces in your instance path. For example, `C:\MultiMC\instances\1.16.1 1\.minecraft` has a space in it, but `C:\MultiMC\instances\1.16.1_1\.minecraft` would be fine.
 * you have at least one world in each instance (doesn't matter if it's practice map/speedrun world/other random world)
+
+If you get the issue that says "Error running command, see troubleshooting guide," follow [these instructions](https://docs.google.com/document/d/1AnotYNNwOOXVQjP4988Z-c5U8Gurj62M8hjovtbY-Aw/edit) and make sure to restart your computer after that so those changes take effect.
 
 ### Get help
 If you need further help, ask in [#public-help](https://discord.com/channels/755878212571103392/861679137805434930) in the [SSG Discord](https://discord.gg/EFvygzt).
