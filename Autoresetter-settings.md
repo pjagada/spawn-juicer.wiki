@@ -69,9 +69,9 @@ global centerPointX := -272.5
 global centerPointZ := 240.5
 global radius := 50
 ```
-[Hanabi's "Optimal Spawn" whitelist](https://cdn.discordapp.com/attachments/984592292578992130/985279894512619590/whitelist.txt) - the green spawns in the image below
+[Hanabi's "Optimal Spawn" whitelist](https://cdn.discordapp.com/attachments/986431075217707021/990740229977686046/whitelist.txt) - the green spawns in the image below
 
-[Hanabi's "Good Spawn" whitelist](https://cdn.discordapp.com/attachments/984592292578992130/985279728606920754/whitelist.txt) - the green and yellow spawns in the image below
+[Hanabi's "Good Spawn" whitelist](https://cdn.discordapp.com/attachments/986431075217707021/990740387255705630/whitelist.txt) - the green and yellow spawns in the image below
 
 [Hanabi's blacklist](https://cdn.discordapp.com/attachments/984592292578992130/984592320613716008/blacklist.txt)
 
