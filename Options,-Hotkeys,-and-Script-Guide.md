@@ -1,6 +1,11 @@
 # Options, Hotkeys, and Script Guide
 
 ## Options - `2_options.ahk`
+* `forcePerchDisplay` - boolean - whether or not you want text to show on screen when you force perch
+* `resetSettings` - boolean - whether or not you want render distance and FOV to reset automatically
+* `FOV` - number - only important if `resetSettings` is `true`, what FOV should be reset to
+* `renderDistance` - number - only important if `resetSettings` is `true`, what render distance should be reset to
+* `shiftPDelay` - number - only important if `resetSettings` is `true`, increase this number if render distance isn't resetting properly
 * `SEED` - string - this is the seed that the `SeedChange` script uses to change the seed in atum for all instances.
 * `toggleSprint` - boolean - whether or not you want the `ToggleSprintHitboxes` script to toggle your sprint (will not do anything if you use hold sprint).
 * `hitboxes` - boolean - whether or not you want the `ToggleSprintHitboxes` script to toggle your hitboxes.
@@ -47,6 +52,7 @@ Except for the exit hotkey, all hotkeys only work if a Minecraft is your active 
 * `5_hotkeys` - _Edit_ this script when you want to change your hotkeys (for `5_SpawnJuicer`)
 * `5_SpawnJuicer` - _Run_ this script to reset
 * `6_worldBopper9000` - _Edit_ this script _once_ to set your instance directory, and _run_ this script when you want to clear worlds
+* `7_SpawnResetVisualizer` - _Run_ this script to visualize your spawn reset settings. Make sure you are in a world and unpaused with gamerule `doImmediateRespawn` as `True` and cheats on. Press `Home` to start the loop, and hold `End` to end the loop. Whitelisted spawns show as white, blacklisted spawns show as black, spawns inside the radius show as green, and spawns outside of the radius show as red.
 * `functions` - Do not touch
 * `speak` - Do not touch
 
