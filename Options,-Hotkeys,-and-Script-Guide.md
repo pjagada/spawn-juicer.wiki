@@ -2,13 +2,7 @@
 
 ## Options - `2_options.ahk`
 * `forcePerchDisplay` - boolean - whether or not you want text to show on screen when you force perch
-* `resetSettings` - boolean - whether or not you want render distance and FOV to reset automatically
 * `FOV` - number - only important if `resetSettings` is `true`, what FOV should be reset to
-* `renderDistance` - number - only important if `resetSettings` is `true`, what render distance should be reset to
-* `shiftPDelay` - number - only important if `resetSettings` is `true`, increase this number if render distance isn't resetting properly
-* `SEED` - string - this is the seed that the `SeedChange` script uses to change the seed in atum for all instances.
-* `toggleSprint` - boolean - whether or not you want the `ToggleSprintHitboxes` script to toggle your sprint (will not do anything if you use hold sprint).
-* `hitboxes` - boolean - whether or not you want the `ToggleSprintHitboxes` script to toggle your hitboxes.
 * `TTS_speed` - integer - how fast you want the TTS person to speak (1 is the slowest).
 * `hotkeyCooldown` - integer - how many milliseconds the script will wait after getting a hotkey input before registering further inputs (useful for if you accidentally double tap a hotkey so it doesn't break everything)
 * `unpauseOnSwitch` - boolean - if this is true, the macro will automatically unpause an instance when you get switched to it
@@ -46,13 +40,10 @@ Except for the exit hotkey, all hotkeys only work if a Minecraft is your active 
 ## Script guide
 
 * `1_InstanceSetup` - _Run_ this script _once_ after creating your instances
-* `2_options` - _Edit_ this script when you need to change your options (for `3_SeedChange`, `4_ToggleSprintHitboxes`, and `5_SpawnJuicer`)
-* `3_SeedChange` - _Run_ this script when you want to change or check what seed is in your instances' atum
-* `4_ToggleSprintHitboxes` - _Run_ this script whenever you launch your instances to turn on hitboxes and/or sprint
-* `5_hotkeys` - _Edit_ this script when you want to change your hotkeys (for `5_SpawnJuicer`)
-* `5_SpawnJuicer` - _Run_ this script to reset
-* `6_worldBopper9000` - _Edit_ this script _once_ to set your instance directory, and _run_ this script when you want to clear worlds
-* `7_SpawnResetVisualizer` - _Run_ this script to visualize your spawn reset settings. Make sure you are in a world and unpaused with gamerule `doImmediateRespawn` as `True` and cheats on. Press `Home` to start the loop, and hold `End` to end the loop. Whitelisted spawns show as white, blacklisted spawns show as black, spawns inside the radius show as green, and spawns outside of the radius show as red.
+* `2_options` - _Edit_ this script when you need to change your options
+* `3_hotkeys` - _Edit_ this script when you want to change your hotkeys
+* `4_SpawnJuicer` - _Run_ this script to reset
+* `5_SpawnResetVisualizer` - _Run_ this script to visualize your spawn reset settings. Make sure you are in a world and unpaused with gamerule `doImmediateRespawn` as `True` and cheats on. Press `Home` to start the loop, and hold `End` to end the loop. Whitelisted spawns show as white, blacklisted spawns show as black, spawns inside the radius show as green, and spawns outside of the radius show as red.
 * `functions` - Do not touch
 * `speak` - Do not touch
 
