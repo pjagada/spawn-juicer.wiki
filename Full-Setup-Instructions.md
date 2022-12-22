@@ -20,7 +20,7 @@
 
 [This video](https://youtu.be/Z8RNLAw5Qf4) also shows some of the next steps if it's easier for you to follow that.
 
-1. [Download](https://www.autohotkey.com/) and install AutoHotkey
+1. [Download](https://www.autohotkey.com/) and install AutoHotkey v1.1. **Do not install v2.0 or higher**
 2. [Download the latest release](https://github.com/pjagada/spawn-juicer/releases/latest) and extract all into one folder.
 3. Open up all your instances (for the initial setup, make sure you keep track of the order and which one is which, so open them slowly).
 4. Slide your instance icons to the left side of the taskbar in order. Instance 1 should be the left-most instance, Instance 2 should the second from the left, and so on.
